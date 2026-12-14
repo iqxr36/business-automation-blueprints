@@ -1,0 +1,9 @@
+# Keep raw/sanitized Make.com blueprint JSON files local so they cannot be downloaded or reused from a public repo
+blueprints-sanitized/
+*.blueprint.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
